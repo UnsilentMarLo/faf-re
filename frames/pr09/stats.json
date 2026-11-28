@@ -4,20 +4,31 @@
   "group": "rivers",
   "api": "d3d11",
   "file": "rivers_d3d11_overview.png",
+  "defaults_vs_prev": [
+   4.95,
+   15.46,
+   5.86
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   1.28,
+   3.0,
+   0.94
+  ],
   "defaults_vs_master": [
-   12.57,
-   30.0,
-   12.63
+   12.56,
+   30.02,
+   12.65
   ],
   "off_vs_master": [
-   12.54,
-   30.06,
-   12.56
+   12.56,
+   30.07,
+   12.64
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   0.0,
+   0.06,
    0.0,
    0.0
   ]
@@ -27,6 +38,17 @@
   "group": "rivers",
   "api": "d3d11",
   "file": "rivers_d3d11_mid.png",
+  "defaults_vs_prev": [
+   22.06,
+   14.84,
+   25.07
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   4.67,
+   0.9,
+   5.21
+  ],
   "defaults_vs_master": [
    32.98,
    27.85,
@@ -35,14 +57,14 @@
   "off_vs_master": [
    32.92,
    27.89,
-   29.56
+   29.55
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   0.18,
+   0.01,
    0.0,
-   0.17
+   0.0
   ]
  },
  {
@@ -50,15 +72,22 @@
   "group": "levels",
   "api": "d3d11",
   "file": "levels_d3d11_overview.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.05,
+   0.1,
+   0.0
+  ],
   "defaults_vs_master": [
-   10.32,
-   5.6,
-   8.11
+   12.25,
+   19.02,
+   10.1
   ],
   "off_vs_master": [
-   17.67,
-   9.0,
-   11.05
+   12.27,
+   19.06,
+   10.14
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -69,26 +98,75 @@
   ]
  },
  {
-  "scene": "overview",
-  "group": "rivers",
-  "api": "d3d12",
-  "file": "rivers_d3d12_overview.png",
+  "scene": "pools",
+  "group": "levels",
+  "api": "d3d11",
+  "file": "levels_d3d11_pools.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": null,
   "defaults_vs_master": [
-   7.66,
-   14.62,
-   9.63
+   15.88,
+   29.16,
+   10.72
   ],
-  "off_vs_master": [
-   7.69,
-   15.03,
-   9.64
-  ],
+  "off_vs_master": null,
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
    0.0,
    0.0,
    0.0
+  ]
+ },
+ {
+  "scene": "pools_height",
+  "group": "levels",
+  "api": "d3d11",
+  "file": "levels_d3d11_pools_height.png",
+  "prev": null,
+  "off_vs_prev": null,
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": null,
+  "defaults_vs_master": null,
+  "off_vs_master": null,
+  "on_vs_master": null,
+  "repeat_same_build": null,
+  "repeat_master": null
+ },
+ {
+  "scene": "overview",
+  "group": "rivers",
+  "api": "d3d12",
+  "file": "rivers_d3d12_overview.png",
+  "defaults_vs_prev": [
+   6.73,
+   26.5,
+   8.23
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   3.34,
+   7.71,
+   1.78
+  ],
+  "defaults_vs_master": [
+   7.63,
+   14.62,
+   9.6
+  ],
+  "off_vs_master": [
+   7.73,
+   15.04,
+   9.68
+  ],
+  "on_vs_master": null,
+  "repeat_same_build": null,
+  "repeat_master": [
+   0.34,
+   0.07,
+   0.19
   ]
  },
  {
@@ -96,22 +174,33 @@
   "group": "rivers",
   "api": "d3d12",
   "file": "rivers_d3d12_mid.png",
+  "defaults_vs_prev": [
+   25.65,
+   20.6,
+   26.08
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   12.52,
+   2.45,
+   8.78
+  ],
   "defaults_vs_master": [
-   22.68,
+   22.66,
    17.29,
-   23.91
+   23.89
   ],
   "off_vs_master": [
-   22.92,
+   22.94,
    17.68,
-   24.12
+   24.14
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
+   0.09,
    0.0,
-   0.0,
-   0.0
+   0.06
   ]
  },
  {
@@ -119,15 +208,22 @@
   "group": "levels",
   "api": "d3d12",
   "file": "levels_d3d12_overview.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.04,
+   0.11,
+   0.0
+  ],
   "defaults_vs_master": [
-   1.84,
-   10.33,
-   1.18
+   2.96,
+   5.87,
+   2.06
   ],
   "off_vs_master": [
-   9.33,
-   10.78,
-   4.57
+   2.98,
+   6.02,
+   2.06
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -138,26 +234,75 @@
   ]
  },
  {
-  "scene": "overview",
-  "group": "rivers",
-  "api": "vulkan",
-  "file": "rivers_vulkan_overview.png",
+  "scene": "pools",
+  "group": "levels",
+  "api": "d3d12",
+  "file": "levels_d3d12_pools.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": null,
   "defaults_vs_master": [
-   7.96,
-   14.26,
-   9.92
+   4.36,
+   4.41,
+   4.84
   ],
-  "off_vs_master": [
-   8.0,
-   14.58,
-   9.88
-  ],
+  "off_vs_master": null,
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
    0.0,
    0.0,
    0.0
+  ]
+ },
+ {
+  "scene": "pools_height",
+  "group": "levels",
+  "api": "d3d12",
+  "file": "levels_d3d12_pools_height.png",
+  "prev": null,
+  "off_vs_prev": null,
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": null,
+  "defaults_vs_master": null,
+  "off_vs_master": null,
+  "on_vs_master": null,
+  "repeat_same_build": null,
+  "repeat_master": null
+ },
+ {
+  "scene": "overview",
+  "group": "rivers",
+  "api": "vulkan",
+  "file": "rivers_vulkan_overview.png",
+  "defaults_vs_prev": [
+   6.52,
+   27.19,
+   6.41
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   3.07,
+   7.77,
+   1.61
+  ],
+  "defaults_vs_master": [
+   7.73,
+   14.22,
+   9.75
+  ],
+  "off_vs_master": [
+   7.82,
+   14.55,
+   9.8
+  ],
+  "on_vs_master": null,
+  "repeat_same_build": null,
+  "repeat_master": [
+   0.32,
+   0.06,
+   0.13
   ]
  },
  {
@@ -165,15 +310,56 @@
   "group": "rivers",
   "api": "vulkan",
   "file": "rivers_vulkan_mid.png",
+  "defaults_vs_prev": [
+   26.18,
+   21.69,
+   26.0
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   12.21,
+   2.47,
+   8.51
+  ],
   "defaults_vs_master": [
    22.68,
    14.28,
-   23.88
+   23.86
   ],
   "off_vs_master": [
-   22.91,
+   22.95,
    14.63,
-   24.13
+   24.12
+  ],
+  "on_vs_master": null,
+  "repeat_same_build": null,
+  "repeat_master": [
+   0.09,
+   0.0,
+   0.04
+  ]
+ },
+ {
+  "scene": "overview",
+  "group": "levels",
+  "api": "vulkan",
+  "file": "levels_vulkan_overview.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.26,
+   0.11,
+   0.09
+  ],
+  "defaults_vs_master": [
+   2.99,
+   5.91,
+   2.13
+  ],
+  "off_vs_master": [
+   3.28,
+   6.05,
+   2.27
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -184,20 +370,19 @@
   ]
  },
  {
-  "scene": "overview",
+  "scene": "pools",
   "group": "levels",
   "api": "vulkan",
-  "file": "levels_vulkan_overview.png",
+  "file": "levels_vulkan_pools.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": null,
   "defaults_vs_master": [
-   2.18,
-   10.26,
-   2.98
+   4.42,
+   4.47,
+   4.85
   ],
-  "off_vs_master": [
-   9.65,
-   10.72,
-   6.32
-  ],
+  "off_vs_master": null,
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
@@ -205,5 +390,21 @@
    0.0,
    0.0
   ]
+ },
+ {
+  "scene": "pools_height",
+  "group": "levels",
+  "api": "vulkan",
+  "file": "levels_vulkan_pools_height.png",
+  "prev": null,
+  "off_vs_prev": null,
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": null,
+  "defaults_vs_master": null,
+  "off_vs_master": null,
+  "on_vs_master": null,
+  "repeat_same_build": null,
+  "repeat_master": null
  }
 ]

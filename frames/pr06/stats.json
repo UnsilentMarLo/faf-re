@@ -4,26 +4,37 @@
   "group": "sr",
   "api": "d3d11",
   "file": "sr_d3d11_ships.png",
+  "defaults_vs_prev": [
+   16.88,
+   11.28,
+   1.62
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.02,
+   0.02,
+   0.0
+  ],
   "defaults_vs_master": [
    99.07,
    99.47,
-   99.32
+   99.29
   ],
   "off_vs_master": [
    99.07,
    99.47,
-   99.32
+   99.29
   ],
   "on_vs_master": null,
   "repeat_same_build": [
-   17.34,
-   12.79,
-   1.35
+   18.65,
+   12.81,
+   1.94
   ],
   "repeat_master": [
-   2.58,
-   4.88,
-   0.75
+   3.9,
+   6.03,
+   1.06
   ]
  },
  {
@@ -31,26 +42,37 @@
   "group": "sr",
   "api": "d3d11",
   "file": "sr_d3d11_coast_near.png",
+  "defaults_vs_prev": [
+   14.66,
+   10.32,
+   1.92
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.0,
+   0.0,
+   0.0
+  ],
   "defaults_vs_master": [
    99.23,
-   99.95,
-   98.48
+   99.96,
+   98.49
   ],
   "off_vs_master": [
    99.23,
-   99.95,
-   98.48
+   99.96,
+   98.49
   ],
   "on_vs_master": null,
   "repeat_same_build": [
-   14.47,
-   12.57,
-   1.81
+   15.69,
+   13.05,
+   2.36
   ],
   "repeat_master": [
-   1.49,
-   2.21,
-   0.71
+   2.11,
+   2.97,
+   1.04
   ]
  },
  {
@@ -58,15 +80,26 @@
   "group": "astro",
   "api": "d3d11",
   "file": "astro_d3d11_lake_wide.png",
+  "defaults_vs_prev": [
+   3.04,
+   3.72,
+   0.1
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.8,
+   0.97,
+   0.3
+  ],
   "defaults_vs_master": [
-   66.5,
-   40.86,
-   55.57
+   65.9,
+   40.28,
+   54.96
   ],
   "off_vs_master": [
-   66.81,
-   41.08,
-   56.03
+   66.41,
+   40.82,
+   55.53
   ],
   "on_vs_master": null,
   "repeat_same_build": [
@@ -75,9 +108,9 @@
    0.1
   ],
   "repeat_master": [
-   1.13,
-   1.68,
-   0.61
+   0.0,
+   0.0,
+   0.0
   ]
  },
  {
@@ -85,15 +118,26 @@
   "group": "astro",
   "api": "d3d11",
   "file": "astro_d3d11_lake_mid.png",
+  "defaults_vs_prev": [
+   4.95,
+   0.0,
+   0.15
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.07,
+   0.23,
+   0.02
+  ],
   "defaults_vs_master": [
-   55.53,
-   37.99,
-   27.78
+   55.55,
+   38.15,
+   27.92
   ],
   "off_vs_master": [
-   55.51,
-   38.06,
-   27.77
+   55.55,
+   38.2,
+   27.95
   ],
   "on_vs_master": null,
   "repeat_same_build": [
@@ -102,9 +146,9 @@
    0.15
   ],
   "repeat_master": [
-   0.29,
-   0.31,
-   0.15
+   0.15,
+   0.45,
+   0.11
   ]
  },
  {
@@ -112,26 +156,37 @@
   "group": "sr",
   "api": "d3d12",
   "file": "sr_d3d12_ships.png",
+  "defaults_vs_prev": [
+   22.2,
+   19.75,
+   0.74
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.07,
+   0.05,
+   0.0
+  ],
   "defaults_vs_master": [
    89.53,
-   90.92,
-   88.01
+   90.68,
+   87.94
   ],
   "off_vs_master": [
-   89.54,
-   90.93,
-   88.0
+   89.53,
+   90.69,
+   87.94
   ],
   "on_vs_master": null,
   "repeat_same_build": [
-   50.38,
-   50.83,
-   27.29
+   52.92,
+   51.72,
+   31.66
   ],
   "repeat_master": [
-   0.0,
-   0.0,
-   0.0
+   10.39,
+   12.27,
+   0.62
   ]
  },
  {
@@ -139,26 +194,37 @@
   "group": "sr",
   "api": "d3d12",
   "file": "sr_d3d12_coast_near.png",
-  "defaults_vs_master": [
-   86.44,
-   89.78,
-   83.5
+  "defaults_vs_prev": [
+   13.93,
+   7.92,
+   0.37
   ],
-  "off_vs_master": [
-   86.44,
-   89.78,
-   83.5
-  ],
-  "on_vs_master": null,
-  "repeat_same_build": [
-   41.12,
-   35.47,
-   15.1
-  ],
-  "repeat_master": [
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
    0.0,
    0.0,
    0.0
+  ],
+  "defaults_vs_master": [
+   86.42,
+   90.18,
+   83.52
+  ],
+  "off_vs_master": [
+   86.42,
+   90.18,
+   83.52
+  ],
+  "on_vs_master": null,
+  "repeat_same_build": [
+   44.15,
+   36.92,
+   20.06
+  ],
+  "repeat_master": [
+   8.1,
+   7.94,
+   0.64
   ]
  },
  {
@@ -166,15 +232,26 @@
   "group": "astro",
   "api": "d3d12",
   "file": "astro_d3d12_lake_wide.png",
+  "defaults_vs_prev": [
+   7.99,
+   4.35,
+   0.91
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   1.33,
+   1.51,
+   1.02
+  ],
   "defaults_vs_master": [
-   36.78,
-   8.81,
-   31.15
+   38.26,
+   10.34,
+   31.28
   ],
   "off_vs_master": [
-   36.79,
-   8.79,
-   31.06
+   37.91,
+   9.67,
+   30.77
   ],
   "on_vs_master": null,
   "repeat_same_build": [
@@ -183,9 +260,9 @@
    3.07
   ],
   "repeat_master": [
-   1.02,
-   1.35,
-   0.25
+   3.75,
+   2.96,
+   0.89
   ]
  },
  {
@@ -193,15 +270,26 @@
   "group": "astro",
   "api": "d3d12",
   "file": "astro_d3d12_lake_mid.png",
+  "defaults_vs_prev": [
+   5.25,
+   0.61,
+   0.17
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.03,
+   0.06,
+   0.0
+  ],
   "defaults_vs_master": [
-   10.49,
-   0.32,
-   9.14
+   12.09,
+   0.6,
+   9.54
   ],
   "off_vs_master": [
-   10.53,
-   0.48,
-   9.15
+   12.05,
+   0.46,
+   9.52
   ],
   "on_vs_master": null,
   "repeat_same_build": [
@@ -210,9 +298,9 @@
    1.15
   ],
   "repeat_master": [
-   0.65,
-   0.19,
-   0.08
+   3.28,
+   0.58,
+   0.31
   ]
  },
  {
@@ -220,22 +308,33 @@
   "group": "sr",
   "api": "vulkan",
   "file": "sr_vulkan_ships.png",
+  "defaults_vs_prev": [
+   73.5,
+   66.56,
+   65.55
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.09,
+   0.06,
+   0.01
+  ],
   "defaults_vs_master": [
-   90.1,
-   90.1,
-   89.48
+   90.27,
+   90.4,
+   89.52
   ],
   "off_vs_master": [
-   90.1,
-   90.1,
-   89.49
+   90.28,
+   90.4,
+   89.53
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   46.22,
-   50.43,
-   6.69
+   3.31,
+   5.2,
+   0.28
   ]
  },
  {
@@ -243,22 +342,33 @@
   "group": "sr",
   "api": "vulkan",
   "file": "sr_vulkan_coast_near.png",
+  "defaults_vs_prev": [
+   69.68,
+   60.84,
+   59.62
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.0,
+   0.0,
+   0.0
+  ],
   "defaults_vs_master": [
-   87.15,
-   90.33,
-   84.35
+   87.47,
+   89.44,
+   84.82
   ],
   "off_vs_master": [
-   87.15,
-   90.33,
-   84.35
+   87.47,
+   89.44,
+   84.82
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   41.8,
-   41.62,
-   4.75
+   3.04,
+   3.43,
+   0.31
   ]
  },
  {
@@ -266,22 +376,33 @@
   "group": "astro",
   "api": "vulkan",
   "file": "astro_vulkan_lake_wide.png",
+  "defaults_vs_prev": [
+   15.48,
+   5.6,
+   1.52
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.55,
+   0.58,
+   0.14
+  ],
   "defaults_vs_master": [
-   36.01,
-   7.66,
-   29.79
+   39.33,
+   10.44,
+   30.86
   ],
   "off_vs_master": [
-   35.98,
-   7.48,
-   29.83
+   39.66,
+   10.69,
+   31.24
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   1.0,
-   0.99,
-   0.97
+   12.07,
+   5.64,
+   1.02
   ]
  },
  {
@@ -289,22 +410,33 @@
   "group": "astro",
   "api": "vulkan",
   "file": "astro_vulkan_lake_mid.png",
+  "defaults_vs_prev": [
+   7.99,
+   0.31,
+   0.72
+  ],
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.03,
+   0.07,
+   0.0
+  ],
   "defaults_vs_master": [
-   10.14,
-   0.44,
-   8.36
+   13.07,
+   0.17,
+   8.82
   ],
   "off_vs_master": [
-   10.19,
-   0.59,
-   8.39
+   13.01,
+   0.01,
+   8.81
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   0.0,
-   0.0,
-   0.0
+   8.26,
+   0.01,
+   0.52
   ]
  }
 ]

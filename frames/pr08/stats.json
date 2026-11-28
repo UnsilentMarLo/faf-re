@@ -4,20 +4,27 @@
   "group": "rivers",
   "api": "d3d11",
   "file": "rivers_d3d11_overview.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.31,
+   0.18,
+   0.21
+  ],
   "defaults_vs_master": [
-   12.91,
-   34.78,
-   12.95
+   12.9,
+   34.79,
+   12.97
   ],
   "off_vs_master": [
-   12.85,
-   34.79,
-   12.87
+   12.8,
+   34.78,
+   12.8
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   0.0,
+   0.06,
    0.0,
    0.0
   ]
@@ -27,22 +34,29 @@
   "group": "rivers",
   "api": "d3d11",
   "file": "rivers_d3d11_mid.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.06,
+   0.0,
+   0.03
+  ],
   "defaults_vs_master": [
-   37.67,
+   37.66,
    39.77,
    34.83
   ],
   "off_vs_master": [
    37.67,
    39.77,
-   34.84
+   34.85
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   0.18,
+   0.01,
    0.0,
-   0.17
+   0.0
   ]
  },
  {
@@ -50,22 +64,29 @@
   "group": "rivers",
   "api": "d3d12",
   "file": "rivers_d3d12_overview.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.4,
+   0.21,
+   0.28
+  ],
   "defaults_vs_master": [
-   8.72,
+   8.73,
    31.8,
-   9.5
+   9.51
   ],
   "off_vs_master": [
    9.09,
-   31.98,
-   9.72
+   31.99,
+   9.75
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   0.0,
-   0.0,
-   0.0
+   0.34,
+   0.07,
+   0.19
   ]
  },
  {
@@ -73,22 +94,29 @@
   "group": "rivers",
   "api": "d3d12",
   "file": "rivers_d3d12_mid.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.09,
+   0.0,
+   0.01
+  ],
   "defaults_vs_master": [
-   30.11,
+   30.12,
    34.93,
    31.7
   ],
   "off_vs_master": [
    30.2,
    34.93,
-   31.72
+   31.73
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
+   0.09,
    0.0,
-   0.0,
-   0.0
+   0.06
   ]
  },
  {
@@ -96,22 +124,29 @@
   "group": "rivers",
   "api": "vulkan",
   "file": "rivers_vulkan_overview.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.39,
+   0.22,
+   0.21
+  ],
   "defaults_vs_master": [
-   9.49,
-   31.21,
-   11.53
+   9.2,
+   31.16,
+   11.46
   ],
   "off_vs_master": [
-   9.39,
-   31.27,
-   11.49
+   9.56,
+   31.34,
+   11.67
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
-   0.0,
-   0.0,
-   0.0
+   0.32,
+   0.06,
+   0.13
   ]
  },
  {
@@ -119,22 +154,29 @@
   "group": "rivers",
   "api": "vulkan",
   "file": "rivers_vulkan_mid.png",
+  "defaults_vs_prev": null,
+  "on_vs_defaults": null,
+  "off_vs_defaults": [
+   0.14,
+   0.0,
+   0.08
+  ],
   "defaults_vs_master": [
-   30.3,
+   30.22,
    32.37,
-   31.94
+   31.92
   ],
   "off_vs_master": [
-   30.31,
+   30.36,
    32.37,
-   31.95
+   32.01
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
   "repeat_master": [
+   0.09,
    0.0,
-   0.0,
-   0.0
+   0.04
   ]
  }
 ]
