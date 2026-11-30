@@ -5,25 +5,25 @@
   "api": "d3d11",
   "file": "rivers_d3d11_overview.png",
   "defaults_vs_prev": [
-   4.95,
-   15.46,
-   5.86
+   5.58,
+   16.15,
+   6.15
   ],
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   1.28,
-   3.0,
-   0.94
+   1.56,
+   3.05,
+   1.3
   ],
   "defaults_vs_master": [
-   12.56,
-   30.02,
-   12.65
+   12.27,
+   29.93,
+   12.24
   ],
   "off_vs_master": [
-   12.56,
-   30.07,
-   12.64
+   12.51,
+   30.04,
+   12.54
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -39,25 +39,25 @@
   "api": "d3d11",
   "file": "rivers_d3d11_mid.png",
   "defaults_vs_prev": [
-   22.06,
-   14.84,
-   25.07
+   22.51,
+   16.03,
+   25.04
   ],
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   4.67,
-   0.9,
-   5.21
+   4.72,
+   0.83,
+   5.34
   ],
   "defaults_vs_master": [
-   32.98,
-   27.85,
-   29.73
+   32.73,
+   27.56,
+   29.46
   ],
   "off_vs_master": [
-   32.92,
-   27.89,
-   29.55
+   32.78,
+   27.59,
+   29.43
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -75,18 +75,18 @@
   "defaults_vs_prev": null,
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   0.05,
+   0.27,
    0.1,
-   0.0
+   0.13
   ],
   "defaults_vs_master": [
-   12.25,
-   19.02,
-   10.1
+   12.12,
+   19.04,
+   9.96
   ],
   "off_vs_master": [
-   12.27,
-   19.06,
+   12.26,
+   19.07,
    10.14
   ],
   "on_vs_master": null,
@@ -106,9 +106,9 @@
   "on_vs_defaults": null,
   "off_vs_defaults": null,
   "defaults_vs_master": [
-   15.88,
-   29.16,
-   10.72
+   15.86,
+   29.15,
+   10.68
   ],
   "off_vs_master": null,
   "on_vs_master": null,
@@ -141,25 +141,25 @@
   "api": "d3d12",
   "file": "rivers_d3d12_overview.png",
   "defaults_vs_prev": [
-   6.73,
-   26.5,
-   8.23
+   6.41,
+   19.44,
+   6.32
   ],
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   3.34,
-   7.71,
-   1.78
+   5.38,
+   20.52,
+   3.54
   ],
   "defaults_vs_master": [
-   7.63,
-   14.62,
-   9.6
+   9.02,
+   27.18,
+   9.99
   ],
   "off_vs_master": [
-   7.73,
-   15.04,
-   9.68
+   7.41,
+   15.0,
+   7.8
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -175,25 +175,25 @@
   "api": "d3d12",
   "file": "rivers_d3d12_mid.png",
   "defaults_vs_prev": [
-   25.65,
-   20.6,
-   26.08
+   25.55,
+   17.2,
+   25.87
   ],
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   12.52,
-   2.45,
-   8.78
+   16.06,
+   7.21,
+   11.68
   ],
   "defaults_vs_master": [
-   22.66,
-   17.29,
-   23.89
+   26.43,
+   22.77,
+   27.52
   ],
   "off_vs_master": [
-   22.94,
-   17.68,
-   24.14
+   22.92,
+   17.67,
+   24.12
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -211,19 +211,19 @@
   "defaults_vs_prev": null,
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   0.04,
-   0.11,
+   0.3,
+   0.6,
    0.0
   ],
   "defaults_vs_master": [
-   2.96,
-   5.87,
-   2.06
+   5.48,
+   12.23,
+   5.13
   ],
   "off_vs_master": [
-   2.98,
-   6.02,
-   2.06
+   5.43,
+   12.26,
+   5.16
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -242,9 +242,9 @@
   "on_vs_defaults": null,
   "off_vs_defaults": null,
   "defaults_vs_master": [
-   4.36,
-   4.41,
-   4.84
+   5.09,
+   8.31,
+   5.12
   ],
   "off_vs_master": null,
   "on_vs_master": null,
@@ -277,25 +277,25 @@
   "api": "vulkan",
   "file": "rivers_vulkan_overview.png",
   "defaults_vs_prev": [
-   6.52,
-   27.19,
-   6.41
+   7.12,
+   19.67,
+   8.33
   ],
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   3.07,
-   7.77,
-   1.61
+   5.4,
+   20.63,
+   3.63
   ],
   "defaults_vs_master": [
-   7.73,
-   14.22,
-   9.75
+   9.5,
+   26.6,
+   10.42
   ],
   "off_vs_master": [
-   7.82,
-   14.55,
-   9.8
+   7.56,
+   14.44,
+   8.06
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -311,25 +311,25 @@
   "api": "vulkan",
   "file": "rivers_vulkan_mid.png",
   "defaults_vs_prev": [
-   26.18,
-   21.69,
-   26.0
+   25.63,
+   17.44,
+   25.98
   ],
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   12.21,
-   2.47,
-   8.51
+   15.85,
+   7.34,
+   11.42
   ],
   "defaults_vs_master": [
-   22.68,
-   14.28,
-   23.86
+   26.54,
+   19.92,
+   27.82
   ],
   "off_vs_master": [
-   22.95,
-   14.63,
-   24.12
+   23.03,
+   14.83,
+   24.36
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -347,19 +347,19 @@
   "defaults_vs_prev": null,
   "on_vs_defaults": null,
   "off_vs_defaults": [
-   0.26,
-   0.11,
-   0.09
+   0.39,
+   0.6,
+   0.04
   ],
   "defaults_vs_master": [
-   2.99,
-   5.91,
-   2.13
+   3.37,
+   5.98,
+   2.3
   ],
   "off_vs_master": [
-   3.28,
+   3.33,
    6.05,
-   2.27
+   2.33
   ],
   "on_vs_master": null,
   "repeat_same_build": null,
@@ -378,9 +378,9 @@
   "on_vs_defaults": null,
   "off_vs_defaults": null,
   "defaults_vs_master": [
-   4.42,
-   4.47,
-   4.85
+   4.53,
+   4.58,
+   4.97
   ],
   "off_vs_master": null,
   "on_vs_master": null,
