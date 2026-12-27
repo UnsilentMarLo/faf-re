@@ -352,7 +352,9 @@ namespace moho
 
   bool HdrRenderer::BeginView(
     const int head,
-    std::shared_ptr<CD3DRenderTarget>& frameCopy
+    std::shared_ptr<CD3DRenderTarget>& frameCopy,
+    const int targetWidth,
+    const int targetHeight
   )
   {
     // ren_PipelineSettle: the world draws into another format from this frame on, so every world pipeline is new.
@@ -366,8 +368,9 @@ namespace moho
     }
     CD3DDevice* const device = D3D_GetDevice();
     std::shared_ptr<ID3DRenderTarget>& headLock = device->mRenderTargetLocks[head];
-    const int width = device->GetHeadWidth(static_cast<unsigned int>(head));
-    const int height = device->GetHeadHeight(static_cast<unsigned int>(head));
+    // The float frame is the size of what the head's lock holds: the head, or the render scale's smaller colour target.
+    const int width = targetWidth > 0 ? targetWidth : device->GetHeadWidth(static_cast<unsigned int>(head));
+    const int height = targetHeight > 0 ? targetHeight : device->GetHeadHeight(static_cast<unsigned int>(head));
     if (!headLock || width <= 0 || height <= 0 || !EnsureTargets(width, height)) {
       return false;
     }

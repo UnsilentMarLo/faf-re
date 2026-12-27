@@ -71,8 +71,9 @@ namespace moho
    *
    * Every world pass binds the head through the device's writer lock (`CD3DDevice::SetRenderTarget2`,
    * `GetWriterLock1`) and the water and effects read the view's frame copy (`WRenViewport::mPrimaryTargetLocks`).
-   * `BeginView` swaps both for float targets of the head's size, so those passes draw unchanged; `EndView` maps
-   * the float frame into the head over the current viewport and puts both back. The post passes (TAA, FXAA,
+   * `BeginView` swaps both for float targets of the size the lanes hold (the head's, or the render scale's smaller
+   * ones while the world is drawn scaled), so those passes draw unchanged; `EndView` maps the float frame into
+   * the head (or the scaled colour target) over the current viewport and puts both back. The post passes (TAA, FXAA,
    * sharpening, grading), the view's overlay, the bloom and the interface then run on the 8-bit head as before.
    */
   class HdrRenderer
@@ -82,9 +83,11 @@ namespace moho
 
     /**
      * Starts the float frame for one world view on `head`, whose frame copy is `frameCopy`: the float frame starts as a
-     * copy of what the head holds, and is bound with the head's depth.
+     * copy of what the head holds, and is bound with the head's depth. The float frame is `targetWidth` x
+     * `targetHeight`, the size of the targets in the head's lanes (the render scale's smaller ones while the world is
+     * drawn scaled); 0 means the head's own size.
      */
-    bool BeginView(int head, std::shared_ptr<CD3DRenderTarget>& frameCopy);
+    bool BeginView(int head, std::shared_ptr<CD3DRenderTarget>& frameCopy, int targetWidth = 0, int targetHeight = 0);
 
     /**
      * Maps the float frame into the head and restores the head and the frame copy. Does nothing if not begun. With
